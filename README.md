@@ -1,21 +1,20 @@
-### Hi there 👋
+# Hi there, I'm Lay523 👋
+
+> Build. Explore. Improve.
+
+I enjoy turning ideas into things that work, learning along the way, and making small improvements with every commit.
+
 ## Quick overview
-<span>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Lay523&show_icons=true&hide_border=true&theme=vue-dark" alt="My github stats" />
 
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lay523&langs_count=3" />
-</span>
-<!--
-**Lay523/Lay523** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lay523&amp;show_icons=true&amp;hide_border=true&amp;theme=vue-dark" alt="Lay523's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lay523&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;theme=vue-dark" alt="Lay523's most-used languages" />
+</p>
 
-Here are some ideas to get you started:
+## A little about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning by building.
+- Exploring what is possible with code.
+- Improving one commit at a time.
+
+<p align="center"><em>Progress over perfection.</em></p>

@@ -1,5 +1,23 @@
+<p align="center">
+  <a href="https://nedroe.github.io/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/night.png">
+    <img width="100%" src="assets/day.png" alt="Hi, I'm NedRoe. To be a better man.">
+  </picture></a>
+</p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nedroe&amp;show_icons=true&amp;hide_border=true&amp;theme=vue-dark" alt="NedRoe's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nedroe&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;theme=vue-dark" alt="NedRoe's most-used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-night.svg">
+    <img width="49%" src="assets/activity-day.svg" alt="GitHub contributions over the last 30 days">
+  </picture>&nbsp;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/typing-night.gif">
+    <img width="49%" src="assets/typing-day.gif" alt="NedRoe · Rust and GPUI · Building tiny tools">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-night.svg">
+    <img width="100%" src="assets/stack-day.svg" alt="Go, Rust, Python, Flutter, Node.js, Java, Swift">
+  </picture>
 </p>
